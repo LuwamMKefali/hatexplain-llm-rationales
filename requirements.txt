@@ -1,0 +1,10 @@
+numpy
+pandas
+scikit-learn
+scipy
+matplotlib
+# model notebooks (preinstalled on Kaggle GPU images)
+torch
+transformers>=4.43
+accelerate
+bitsandbytes  # only for optional 4-bit loading
